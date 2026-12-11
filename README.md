@@ -8,4 +8,4 @@ Jenkins CI/CD pipeline.
 - GitHub source control
 - Jenkins pipeline
 - Maven build
-- Automated testing
+- Automated testing 
